@@ -18,6 +18,11 @@ http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
 * Towards Secure IoT Communication with Smart Contracts in a Blockchain Infrastructure
 https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communication_with_Smart_Contracts_in_a_Blockchain_Infrastructure
 
+### Tangle docs:
+
+* some api's functions
+https://github.com/iotaledger/wiki/blob/master/api-proposal.md#getInputs
+
 ## Attacks, Secure IoT (атаки и способы защиты)
 
 * Protocols for Secure Internet of Things
