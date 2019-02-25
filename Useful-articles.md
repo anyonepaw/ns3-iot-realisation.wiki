@@ -10,3 +10,8 @@ https://www.computer.org/csdl/proceedings/acit-csi/2016/4871/00/07916956.pdf
 
 * A Survey on MQTT Protocol for the Internet of Things
 http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
+
+## Blockchain, Tangle and IoT
+ 
+* Towards Secure IoT Communication with Smart Contracts in a Blockchain Infrastructure
+https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communication_with_Smart_Contracts_in_a_Blockchain_Infrastructure
