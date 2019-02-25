@@ -7,3 +7,6 @@ https://www.postscapes.com/internet-of-things-protocols/
 
 * Implementation and Comparison of M2M Protocols for Internet of Things 
 https://www.computer.org/csdl/proceedings/acit-csi/2016/4871/00/07916956.pdf
+
+* A Survey on MQTT Protocol for the Internet of Things
+http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
