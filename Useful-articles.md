@@ -26,6 +26,9 @@ https://github.com/iotaledger/wiki/blob/master/api-proposal.md#getInputs
 * Some docs
 https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
 
+* kerl
+https://github.com/iotaledger/kerl/blob/master/IOTA-Kerl-spec.md
+
 ## Attacks, Secure IoT (атаки и способы защиты)
 
 * Protocols for Secure Internet of Things
