@@ -15,3 +15,8 @@ http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
  
 * Towards Secure IoT Communication with Smart Contracts in a Blockchain Infrastructure
 https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communication_with_Smart_Contracts_in_a_Blockchain_Infrastructure
+
+## Attacks, secure IoT (атаки и способы защиты)
+
+Protocols for Secure Internet of Things
+http://www.mecs-press.org/ijeme/ijeme-v7-n2/IJEME-V7-N2-3.pdf
