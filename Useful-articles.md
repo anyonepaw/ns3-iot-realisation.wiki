@@ -11,7 +11,7 @@ https://www.computer.org/csdl/proceedings/acit-csi/2016/4871/00/07916956.pdf
 * A Survey on MQTT Protocol for the Internet of Things
 http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
 
-* не получается достать - M. Singh, M. A. Rajan, V. L. Shivraj, P. Balamuralidhar, “Secure MQTT for Internet of Things (IoT)”, Communication Systems and Network Technologies (CSNT), 2015 Fifth International Conference.
+* **не получается достать** - M. Singh, M. A. Rajan, V. L. Shivraj, P. Balamuralidhar, “Secure MQTT for Internet of Things (IoT)”, Communication Systems and Network Technologies (CSNT), 2015 Fifth International Conference.
 
 ## Blockchain, Tangle and IoT
  
