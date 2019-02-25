@@ -2,3 +2,6 @@ MQTT and CoAP for IoT description pdf: https://www.researchgate.net/publication/
 
 Описание всех существующих протоколов для IoT и организаций, занимающихся интернет-вещами: 
 https://www.postscapes.com/internet-of-things-protocols/
+
+Implementation and Comparison of M2M Protocols for Internet of Things 
+https://www.computer.org/csdl/proceedings/acit-csi/2016/4871/00/07916956.pdf
