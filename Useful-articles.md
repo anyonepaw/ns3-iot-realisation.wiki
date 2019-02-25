@@ -23,10 +23,10 @@ https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communicat
 * some api's functions
 https://github.com/iotaledger/wiki/blob/master/api-proposal.md#getInputs
 
+* Some docs
+https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
+
 ## Attacks, Secure IoT (атаки и способы защиты)
 
 * Protocols for Secure Internet of Things
 http://www.mecs-press.org/ijeme/ijeme-v7-n2/IJEME-V7-N2-3.pdf
-
-* Some docs
-https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
