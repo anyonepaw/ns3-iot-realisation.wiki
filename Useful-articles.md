@@ -31,6 +31,6 @@ https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
 * Protocols for Secure Internet of Things
 http://www.mecs-press.org/ijeme/ijeme-v7-n2/IJEME-V7-N2-3.pdf
 
-##C++
-Что такое namespace
+## C++
+* Что такое namespace
 https://ru.wikipedia.org/wiki/Пространство_имён_(программирование)
