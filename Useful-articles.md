@@ -26,6 +26,9 @@ https://github.com/iotaledger/wiki/blob/master/api-proposal.md#getInputs
 * Some docs
 https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
 
+* Tangle method
+https://thibault-martinez.github.io/iota.lib.cpp/html/class_i_o_t_a_1_1_a_p_i_1_1_requests_1_1_attach_to_tangle.html
+
 * kerl
 https://github.com/iotaledger/kerl/blob/master/IOTA-Kerl-spec.md
 
