@@ -23,7 +23,7 @@ https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communicat
 * some api's functions
 https://github.com/iotaledger/wiki/blob/master/api-proposal.md#getInputs
 
-* Some docs
+* IOTA C++ Library Methods docs
 https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
 
 * Tangle method
