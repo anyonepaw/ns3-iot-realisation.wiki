@@ -33,6 +33,9 @@ https://docs.wixstatic.com/ugd/1d2842_6a31f86cb1e64e77894143d6ded24957.pdf
 * Водная вода, обзор предыдущих статей
 https://reader.elsevier.com/reader/sd/pii/S2352864817302900?token=8678C363B1DD166134DDD072E627D2EC62429FD998F946A625BEEDD299CF6B345DD6C1DAD120BD823A9152A05735100D
 
+* Изучали для своей приложухи (structural health monitoring) есть любопытные вещи, что-то симулировали, код не привели
+https://www.mdpi.com/1424-8220/18/12/4268/htm
+
 ### Tangle docs:
 
 * some api's functions
