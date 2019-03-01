@@ -19,6 +19,14 @@ http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
 * Towards Secure IoT Communication with Smart Contracts in a Blockchain Infrastructure
 https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communication_with_Smart_Contracts_in_a_Blockchain_Infrastructure
 
+------------------
+
+* Водная вода
+https://www.researchgate.net/publication/325661355_Blockchain_technology_for_security_issues_and_challenges_in_IoT
+
+* Описание всех протоколов консенсуса, разных криптовалют и их применимости, ответы на вопрос нужна ли в архитектуре блокчейн, а также изречение ЗА tangle
+https://ieeexplore.ieee.org/ielx7/6287639/8274985/08370027.pdf?tp=&arnumber=8370027&isnumber=8274985
+
 ### Tangle docs:
 
 * some api's functions
