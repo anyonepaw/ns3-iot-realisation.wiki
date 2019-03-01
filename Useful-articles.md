@@ -1,3 +1,6 @@
+# Seek for articles here: https://ru.wikipedia.org/wiki/Sci-Hub
+
+
 ## MQTT
 
 * MQTT and CoAP for IoT description pdf
@@ -6,13 +9,13 @@ https://www.researchgate.net/publication/323890407_Internet_of_Things_IoT_Protoc
 * Описание всех существующих протоколов для IoT и организаций, занимающихся интернет-вещами:
 https://www.postscapes.com/internet-of-things-protocols/
 
-* Implementation and Comparison of M2M Protocols for Internet of Things
+* Implementation and Comparison of M2M Protocols for the Internet of Things
 https://www.computer.org/csdl/proceedings/acit-csi/2016/4871/00/07916956.pdf
 
 * A Survey on MQTT Protocol for the Internet of Things
 http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
 
-* M. Singh, M. A. Rajan, V. L. Shivraj, P. Balamuralidhar, “Secure MQTT for Internet of Things (IoT)”, Communication Systems and Network Technologies (CSNT), 2015 Fifth International Conference.
+* M. Singh, M. A. Rajan, V. L. Shivraj, P. Balamuralidhar, “Secure MQTT for the Internet of Things (IoT)”, Communication Systems and Network Technologies (CSNT), 2015 Fifth International Conference.
 file:///Users/anyonepaw/Downloads/singh2015.pdf
 
 ## Blockchain, Tangle and IoT
