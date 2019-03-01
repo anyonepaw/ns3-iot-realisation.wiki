@@ -1,4 +1,4 @@
-# Seek for articles here: https://ru.wikipedia.org/wiki/Sci-Hub
+## Seek for articles here: https://ru.wikipedia.org/wiki/Sci-Hub
 
 
 ## MQTT
@@ -16,7 +16,7 @@ https://www.computer.org/csdl/proceedings/acit-csi/2016/4871/00/07916956.pdf
 http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
 
 * M. Singh, M. A. Rajan, V. L. Shivraj, P. Balamuralidhar, “Secure MQTT for the Internet of Things (IoT)”, Communication Systems and Network Technologies (CSNT), 2015 Fifth International Conference.
-file:///Users/anyonepaw/Downloads/singh2015.pdf
+https://ieeexplore.ieee.org/document/7280018
 
 ## Blockchain, Tangle and IoT
  
