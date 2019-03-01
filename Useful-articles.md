@@ -27,6 +27,9 @@ https://www.researchgate.net/publication/325661355_Blockchain_technology_for_sec
 * Описание всех протоколов консенсуса, разных криптовалют и их применимости, ответы на вопрос нужна ли в архитектуре блокчейн, а также изречение ЗА tangle
 https://ieeexplore.ieee.org/ielx7/6287639/8274985/08370027.pdf?tp=&arnumber=8370027&isnumber=8274985
 
+* Водная вода, обзор предыдущих статей
+https://reader.elsevier.com/reader/sd/pii/S2352864817302900?token=8678C363B1DD166134DDD072E627D2EC62429FD998F946A625BEEDD299CF6B345DD6C1DAD120BD823A9152A05735100D
+
 ### Tangle docs:
 
 * some api's functions
