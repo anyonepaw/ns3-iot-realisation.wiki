@@ -18,7 +18,7 @@ http://cseku.ac.bd/faculty/~kazi/files/cn_msc/MQTT.pdf
 * M. Singh, M. A. Rajan, V. L. Shivraj, P. Balamuralidhar, “Secure MQTT for the Internet of Things (IoT)”, Communication Systems and Network Technologies (CSNT), 2015 Fifth International Conference.
 https://ieeexplore.ieee.org/document/7280018
 
-# Работа с библиотекой MQTT
+### Работа с библиотекой MQTT
 https://www.eclipse.org/paho/files/mqttdoc/MQTTClient/html/pubsync.html
 
 ## Blockchain, Tangle and IoT
