@@ -28,6 +28,9 @@ https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communicat
 
 * Описание добавления адресов
 http://iotasupport.com/how-addresses-are-used-in-IOTA.shtml
+
+* Tangle white papers
+https://www.iota.org/research/academic-papers
 ------------------
 
 * Водная вода
