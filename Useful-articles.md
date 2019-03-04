@@ -26,6 +26,8 @@ https://www.eclipse.org/paho/files/mqttdoc/MQTTClient/html/pubsync.html
 * Towards Secure IoT Communication with Smart Contracts in a Blockchain Infrastructure
 https://www.researchgate.net/publication/328686723_Towards_Secure_IoT_Communication_with_Smart_Contracts_in_a_Blockchain_Infrastructure
 
+* Описание добавления адресов
+http://iotasupport.com/how-addresses-are-used-in-IOTA.shtml
 ------------------
 
 * Водная вода
