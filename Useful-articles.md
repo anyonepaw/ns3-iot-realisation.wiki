@@ -48,6 +48,11 @@ https://reader.elsevier.com/reader/sd/pii/S2352864817302900?token=8678C363B1DD16
 * Изучали для своей приложухи (structural health monitoring) есть любопытные вещи, что-то симулировали, код не привели
 https://www.mdpi.com/1424-8220/18/12/4268/htm
 
+### Blockchain
+* работа ребят, которые написали модуль blockchain к NS3
+https://eprint.iacr.org/2016/555.pdf
+
+
 ### Tangle docs:
 
 * some api's functions
