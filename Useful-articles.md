@@ -78,3 +78,7 @@ https://github.com/nebgnahz/awesome-iot-hacks
 ## C++
 * Что такое namespace
 https://ru.wikipedia.org/wiki/Пространство_имён_(программирование)
+
+## Attacks (in common)
+* Framework for Rogue Wi-Fi Access Point Attack
+https://github.com/P0cL4bs/WiFi-Pumpkin
