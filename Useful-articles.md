@@ -79,6 +79,9 @@ https://github.com/nebgnahz/awesome-iot-hacks
 * Что такое namespace
 https://ru.wikipedia.org/wiki/Пространство_имён_(программирование)
 
+* Подключение библиотеки через Python
+https://garfield001.wordpress.com/2013/04/16/compile-and-link-ns3-program-with-external-library/
+
 ## Attacks (in common)
 * Framework for Rogue Wi-Fi Access Point Attack
 https://github.com/P0cL4bs/WiFi-Pumpkin
