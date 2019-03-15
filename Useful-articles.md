@@ -1,3 +1,41 @@
+# Practice
+### Tangle docs:
+
+* some api's functions
+https://github.com/iotaledger/wiki/blob/master/api-proposal.md#getInputs
+
+* IOTA C++ Library Methods docs
+https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
+
+* Tangle method
+https://thibault-martinez.github.io/iota.lib.cpp/html/class_i_o_t_a_1_1_a_p_i_1_1_requests_1_1_attach_to_tangle.html
+
+* kerl
+https://github.com/iotaledger/kerl/blob/master/IOTA-Kerl-spec.md
+
+## Attacks, Secure IoT (атаки и способы защиты)
+
+* Protocols for Secure Internet of Things
+http://www.mecs-press.org/ijeme/ijeme-v7-n2/IJEME-V7-N2-3.pdf
+
+* A Collection of Hacks in IoT Space so that we can address them (hopefully)
+https://github.com/nebgnahz/awesome-iot-hacks
+
+## C++
+* Что такое namespace
+https://ru.wikipedia.org/wiki/Пространство_имён_(программирование)
+
+* Подключение библиотеки через Python
+https://garfield001.wordpress.com/2013/04/16/compile-and-link-ns3-program-with-external-library/
+
+## Attacks (in common)
+* Framework for Rogue Wi-Fi Access Point Attack
+https://github.com/P0cL4bs/WiFi-Pumpkin
+
+
+
+# Theory
+
 ## Seek for articles here: https://ru.wikipedia.org/wiki/Sci-Hub
 
 
@@ -52,45 +90,6 @@ https://www.mdpi.com/1424-8220/18/12/4268/htm
 * работа ребят, которые написали модуль blockchain к NS3
 https://eprint.iacr.org/2016/555.pdf
 
-
-### Tangle docs:
-
-* some api's functions
-https://github.com/iotaledger/wiki/blob/master/api-proposal.md#getInputs
-
-* IOTA C++ Library Methods docs
-https://thibault-martinez.github.io/iota.lib.cpp/html/annotated.html
-
-* Tangle method
-https://thibault-martinez.github.io/iota.lib.cpp/html/class_i_o_t_a_1_1_a_p_i_1_1_requests_1_1_attach_to_tangle.html
-
-* kerl
-https://github.com/iotaledger/kerl/blob/master/IOTA-Kerl-spec.md
-
-## Attacks, Secure IoT (атаки и способы защиты)
-
-* Protocols for Secure Internet of Things
-http://www.mecs-press.org/ijeme/ijeme-v7-n2/IJEME-V7-N2-3.pdf
-
-* A Collection of Hacks in IoT Space so that we can address them (hopefully)
-https://github.com/nebgnahz/awesome-iot-hacks
-
-## C++
-* Что такое namespace
-https://ru.wikipedia.org/wiki/Пространство_имён_(программирование)
-
-* Подключение библиотеки через Python
-https://garfield001.wordpress.com/2013/04/16/compile-and-link-ns3-program-with-external-library/
-
-## Attacks (in common)
-* Framework for Rogue Wi-Fi Access Point Attack
-https://github.com/P0cL4bs/WiFi-Pumpkin
-
-
-
-***
-
-Теория
 ##Blockchain
 
 * Peer-to-peer сети
