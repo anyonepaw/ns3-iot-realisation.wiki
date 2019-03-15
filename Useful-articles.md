@@ -85,3 +85,13 @@ https://garfield001.wordpress.com/2013/04/16/compile-and-link-ns3-program-with-e
 ## Attacks (in common)
 * Framework for Rogue Wi-Fi Access Point Attack
 https://github.com/P0cL4bs/WiFi-Pumpkin
+
+
+
+***
+
+Теория
+##Blockchain
+
+* Peer-to-peer сети
+https://it.wikireading.ru/8705
