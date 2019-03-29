@@ -36,7 +36,7 @@ https://github.com/P0cL4bs/WiFi-Pumpkin
 
 # Theory
 
-## Seek for articles here: https://ru.wikipedia.org/wiki/Sci-Hub
+## Seek for articles here: http://sci-hub.se
 
 
 ## MQTT
