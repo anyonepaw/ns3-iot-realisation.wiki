@@ -13,7 +13,7 @@ https://thibault-martinez.github.io/iota.lib.cpp/html/class_i_o_t_a_1_1_a_p_i_1_
 * kerl
 https://github.com/iotaledger/kerl/blob/master/IOTA-Kerl-spec.md
 
-## Attacks, Secure IoT (атаки и способы защиты)
+### Attacks, Secure IoT (атаки и способы защиты)
 
 * Protocols for Secure Internet of Things
 http://www.mecs-press.org/ijeme/ijeme-v7-n2/IJEME-V7-N2-3.pdf
@@ -21,7 +21,7 @@ http://www.mecs-press.org/ijeme/ijeme-v7-n2/IJEME-V7-N2-3.pdf
 * A Collection of Hacks in IoT Space so that we can address them (hopefully)
 https://github.com/nebgnahz/awesome-iot-hacks
 
-## C++
+### C++
 * Что такое namespace
 https://ru.wikipedia.org/wiki/Пространство_имён_(программирование)
 
